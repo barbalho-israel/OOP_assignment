@@ -1,23 +1,19 @@
-package ClassesAtributos;
-
 public class Tempo {
-    private DiaSemana dia;
-    double inicioHora;
-    double fimHora;
-    public Tempo(DiaSemana dia, double inicioHora ,double tempoGasto){
-        this.dia = dia;
-        if(inicioHora + tempoGasto > 24.0){
-        }
-        this.inicioHora = inicioHora;
-        fimHora = inicioHora + tempoGasto;
+
+    private String dia;
+    private double inicioHora;
+    private double fimHora;
+    private double minutos;
+
+    public Tempo(String diaSemana) {
     }
-    public DiaSemana getDia() {
-        return dia;
+
+    public void getters() {
     }
-    public double getFimHora() {
-        return fimHora;
+
+    public void setter() {
     }
-    public double getInicioHora() {
-        return inicioHora;
+
+    public void setFimBaseMinutos() {
     }
 }
