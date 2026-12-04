@@ -5,8 +5,17 @@ public class Local {
     private double longitude;
 
     public Local(double latitude, double longitude) {
+        this.latitude = latitude;
+        this.longitude = longitude;
     }
 
-    public void getters() {
+    public double getLatitude() {
+        return latitude;
+    }
+    public double getLongitude() {
+        return longitude;
+    }
+    public String getNome() {
+        return nome;
     }
 }
