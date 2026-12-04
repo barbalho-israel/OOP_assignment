@@ -4,9 +4,19 @@ public class Local {
     private double latitude;
     private double longitude;
 
-    public Local(double latitude, double longitude) {
+    public Local(String nome, double latitude, double longitude) {
+        this.nome = nome;
+        this.latitude = latitude;
+        this.longitude = longitude;
     }
 
-    public void getters() {
+    public String getNome() {
+        return nome;
+    }
+    public double getLongitude() {
+        return longitude;
+    }
+    public double getLatitude() {
+        return latitude;
     }
 }
