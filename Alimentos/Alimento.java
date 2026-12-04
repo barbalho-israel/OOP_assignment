@@ -6,8 +6,32 @@ public abstract class Alimento {
     protected double custoMedio;
     protected String descricao;
 
-    public abstract void getProporcoes();
+    public Alimento(String nome, int kcal, double gramas, double custoMedio, String descricao){
+        this.nome = nome;
+        calorias = kcal;
+        massa = gramas;
+        this.custoMedio = custoMedio;
+        this.descricao = descricao;
+    }
 
-    public void macrosFaltantes() {
+    public abstract String getProporcoes();
+    public abstract double getCarbo();
+    public abstract double getGordura();
+    public abstract double getProteinas();
+
+    public int getCalorias() {
+        return calorias;
+    }
+    public double getMassa() {
+        return massa;
+    }
+    public String getNome() {
+        return nome;
+    }
+    public String getDescricao() {
+        return descricao;
+    }
+    public double getCustoMedio() {
+        return custoMedio;
     }
 }

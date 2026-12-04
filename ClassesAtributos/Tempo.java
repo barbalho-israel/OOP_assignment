@@ -5,15 +5,39 @@ public class Tempo {
     private double fimHora;
     private double minutos;
 
-    public Tempo(String diaSemana) {
+    public Tempo(String diaSemana, double horarioDeInicio) {
+        dia = diaSemana;
+        inicioHora = horarioDeInicio;
     }
 
-    public void getters() {
+    public String getDia() {
+        return dia;
+    }
+    public double getInicioHora() {
+        return inicioHora;
+    }
+    public double getFimHora() {
+        return fimHora;
+    }
+    public double getMinutos() {
+        return minutos;
     }
 
-    public void setter() {
+    private void setMinutos(double minutos) {
+        this.minutos = minutos;
+    }
+    private void setFimHora(double fimHora) {
+        this.fimHora = fimHora;
     }
 
-    public void setFimBaseMinutos() {
+    public void setFimBaseMinutos(double minutos) {
+        if(inicioHora + (minutos / 60) > 24) throw new IllegalArgumentException("Intinerario maior que 24 horas");
+        setMinutos(minutos);
+        fimHora = inicioHora + (minutos / 60);
+    }
+    public void setMinutosBaseFim(double fimHora){
+        if(fimHora > 24) throw new IllegalArgumentException("Intinerario maior que 24 horas");
+        setFimHora(fimHora);
+        minutos = (fimHora - inicioHora) * 60;
     }
 }
