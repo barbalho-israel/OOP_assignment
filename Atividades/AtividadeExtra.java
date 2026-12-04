@@ -5,4 +5,12 @@ public class AtividadeExtra extends Atividade {
     public AtividadeExtra(String nome, Tempo tempoReservado) {
         super(nome, tempoReservado);
     }
+
+    public String getPrazo() {
+        return prazo;
+    }
+
+    public void setPrazo(String prazo) {
+        this.prazo = prazo;
+    }
 }

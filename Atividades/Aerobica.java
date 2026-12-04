@@ -6,10 +6,26 @@ public class Aerobica extends AtividadeFisica implements Feedback {
         super(nome, tempoReservado, kcalPorHora, prioridade);
     }
 
-    public void setDificuldadeBaseFcMedia() {
+    public double getFcMedia() {
+        return fcMedia;
+    }
+
+    public void setFcMedia(double fcMedia) {
+        this.fcMedia = fcMedia;
+    }
+
+    public void setDificuldadeBaseFcardMedia() {
+        if (fcMedia < 100) {
+            nivel = "Baixa";
+        } else if (fcMedia < 150) {
+            nivel = "Moderada";
+        } else {
+            nivel = "Alta";
+        }
     }
 
     @Override
     public void feedbackAtividade(String feedback) {
+        super.feedbackAtividade(feedback);
     }
 }
