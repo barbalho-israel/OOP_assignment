@@ -17,4 +17,3 @@ Anatomia de um bom prompt
 6. Entrega
    
    O que a IA deve apresentar ao terminar?
-

@@ -22,7 +22,7 @@ explique a necessidade e peça autorização.
 
 ## 3. Desenvolvimento
 - Antes de implementar, examine o código existente.
-- Preserve o trabalho dos colegas.
+- Priorize a preservação do trabalho dos colegas.
 - Não reescreva funcionalidades sem necessidade.
 - Prefira soluções simples e legíveis.
 - Não invente requisitos.
