@@ -1,8 +1,12 @@
 package atividades;
 
 import classesatributos.Tempo;
+import java.io.Serial;
 
 public class OutrasMetas extends AtividadeExtra {
+
+    @Serial
+    private static final long serialVersionUID = 1L;
 
     private String beneficios;
     private String progressoTotal;

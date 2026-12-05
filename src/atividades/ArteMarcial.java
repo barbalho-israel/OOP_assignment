@@ -2,8 +2,12 @@ package atividades;
 
 import classesatributos.Tempo;
 import classesatributos.Local;
+import java.io.Serial;
 
 public class ArteMarcial extends AtividadeFisica implements Feedback {
+
+    @Serial
+    private static final long serialVersionUID = 1L;
 
     private Local dojo;
 

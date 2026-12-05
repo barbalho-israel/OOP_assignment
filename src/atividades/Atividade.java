@@ -1,9 +1,16 @@
 package atividades;
 
 import classesatributos.Tempo;
+import java.io.Serial;
+import java.io.Serializable;
+import java.util.UUID;
 
-public class Atividade {
+public class Atividade implements Serializable {
 
+    @Serial
+    private static final long serialVersionUID = 1L;
+
+    private final UUID id;
     protected Tempo tempoReservado;
     protected String nome;
     protected String descricao;
@@ -12,12 +19,17 @@ public class Atividade {
     protected boolean cumprida;
 
     public Atividade(String nome, Tempo tempoReservado) {
+        this.id = UUID.randomUUID();
         this.nome = nome;
         this.tempoReservado = tempoReservado;
         this.descricao = "";
         this.tipo = getClass().getSimpleName();
         this.nivel = "Não definido";
         this.cumprida = false;
+    }
+
+    public UUID getId() {
+        return id;
     }
 
     public Tempo getTempoReservado() {
@@ -74,6 +86,14 @@ public class Atividade {
 
     public void atualizarStatus() {
         cumprida = !cumprida;
+    }
+
+    public void concluir() {
+        cumprida = true;
+    }
+
+    public void reabrir() {
+        cumprida = false;
     }
 
     public void atualizarDescricao(String novaDescricao) {

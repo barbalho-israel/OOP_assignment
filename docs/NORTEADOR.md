@@ -19,7 +19,6 @@ Projeto de Programação Orientada a Objetos
 3. Interfaces
 4. Exceções e pacotes
 5. Classes e métodos genéricos
-6. Princípios SOLID
 7. Java Collections
 8. Java reflection
 

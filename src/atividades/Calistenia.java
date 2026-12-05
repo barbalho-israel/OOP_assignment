@@ -1,8 +1,12 @@
 package atividades;
 
 import classesatributos.Tempo;
+import java.io.Serial;
 
 public class Calistenia extends AtividadeFisica implements Feedback {
+
+    @Serial
+    private static final long serialVersionUID = 1L;
 
     private int series;
     private int repeticoes;

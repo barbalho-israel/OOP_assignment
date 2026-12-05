@@ -1,6 +1,12 @@
 package classesatributos;
 
-public class Local {
+import java.io.Serial;
+import java.io.Serializable;
+
+public class Local implements Serializable {
+
+    @Serial
+    private static final long serialVersionUID = 1L;
 
     private String nome;
     private double latitude;

@@ -1,8 +1,12 @@
 package atividades;
 
 import classesatributos.Tempo;
+import java.io.Serial;
 
 public class AtividadeFisica extends Atividade implements Feedback {
+
+    @Serial
+    private static final long serialVersionUID = 1L;
 
     protected double kcalPorHora;
     protected int prioridade;

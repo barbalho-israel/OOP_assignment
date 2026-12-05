@@ -1,8 +1,12 @@
 package atividades;
 
 import classesatributos.Tempo;
+import java.io.Serial;
 
 public class Aerobica extends AtividadeFisica implements Feedback {
+
+    @Serial
+    private static final long serialVersionUID = 1L;
 
     private double fcMedia;
 

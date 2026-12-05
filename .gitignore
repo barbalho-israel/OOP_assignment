@@ -1,0 +1,7 @@
+# Arquivos compilados
+bin/
+*.class
+
+# Dados locais
+dados/*.properties
+dados/*.dat

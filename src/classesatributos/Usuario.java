@@ -4,6 +4,10 @@ import atividades.Atividade;
 import alimentos.Dieta;
 
 import java.util.ArrayList;
+import java.util.List;
+import java.util.Objects;
+import java.util.Optional;
+import java.util.UUID;
 
 public class Usuario {
 
@@ -102,7 +106,7 @@ public class Usuario {
     }
 
     public ArrayList<Atividade> getAtividades() {
-        return atividades;
+        return new ArrayList<>(atividades);
     }
 
     public ArrayList<Dieta> getDieta() {
@@ -134,7 +138,32 @@ public class Usuario {
     }
 
     public void setAtividades(ArrayList<Atividade> atividades) {
-        this.atividades = atividades;
+        ArrayList<Atividade> copia = new ArrayList<>(Objects.requireNonNull(
+                atividades, "A lista de atividades não pode ser null."));
+        if (copia.stream().anyMatch(Objects::isNull)) {
+            throw new IllegalArgumentException("A lista não pode conter atividade null.");
+        }
+        this.atividades = copia;
+    }
+
+    public void adicionarAtividade(Atividade atividade) {
+        atividades.add(Objects.requireNonNull(atividade, "A atividade não pode ser null."));
+    }
+
+    public List<Atividade> listarAtividades() {
+        return List.copyOf(atividades);
+    }
+
+    public Optional<Atividade> buscarAtividadePorId(UUID id) {
+        Objects.requireNonNull(id, "O ID da atividade não pode ser null.");
+        return atividades.stream()
+                .filter(atividade -> atividade.getId().equals(id))
+                .findFirst();
+    }
+
+    public boolean removerAtividade(UUID id) {
+        Objects.requireNonNull(id, "O ID da atividade não pode ser null.");
+        return atividades.removeIf(atividade -> atividade.getId().equals(id));
     }
 
     public void setDieta(ArrayList<Dieta> dieta) {
