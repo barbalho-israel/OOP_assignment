@@ -1,0 +1,1 @@
+Esse projeto teve um aumento exponencial a partir do último encontro, o motivo foi uma sessão initerrupta de 12 horas de código de Israel Barbalho dos Santos
