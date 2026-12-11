@@ -1,6 +1,13 @@
 
 package cli;
 
+import alimentos.Alimento;
+import alimentos.Carbo;
+import alimentos.Dieta;
+import alimentos.Gordura;
+import alimentos.Ingrediente;
+import alimentos.Proteina;
+import alimentos.Receita;
 import atividades.Aerobica;
 import atividades.ArteMarcial;
 import atividades.Atividade;
@@ -11,13 +18,6 @@ import atividades.LazerTempoLivre;
 import atividades.Musculacao;
 import atividades.OutrasMetas;
 import atividades.Projeto;
-import alimentos.Alimento;
-import alimentos.Carbo;
-import alimentos.Dieta;
-import alimentos.Gordura;
-import alimentos.Ingrediente;
-import alimentos.Proteina;
-import alimentos.Receita;
 import classesatributos.Local;
 import classesatributos.Tempo;
 import classesatributos.Usuario;
